@@ -26,5 +26,4 @@ I’m focused on building hands-on skills in **SOC operations, AI security, clou
 - Land an entry-level IT or SOC role  
 - Grow into cloud + AI security over the next 5 years  
 
-## 🌐 Portfolio
-Coming soon: **ravicyberops.com** (GitHub + Vercel)
+🌐 Portfolio: [ravicyberops.com](https://ravicyberops.com)
