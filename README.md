@@ -1,15 +1,21 @@
 # Hi, I'm Ravi Puri 👋
 
-## Cybersecurity Student | Building Practical Skills Through Hands-On Labs
+## Cybersecurity & GRC | Building Both the Controls and the Case for Them
 
-I am documenting my transition into cybersecurity through completed labs, investigations, and technical projects. Every item linked below represents work I have personally completed in an authorized learning environment and can explain in an interview.
+I'm building dual-track expertise in hands-on cybersecurity operations and GRC/compliance — administering real infrastructure (Active Directory, SIEM, Group Policy hardening) while producing the governance artifacts (risk registers, control mappings, audit documentation) that explain why those controls matter. Every item linked below represents work I have personally completed in an authorized environment and can explain in an interview.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ravicyberops.com-6be4c3?style=for-the-badge)](https://ravicyberops.com)
 [![SOC Labs](https://img.shields.io/badge/GitHub-SOC--LABS-6aa9ff?style=for-the-badge&logo=github)](https://github.com/RJCYBER01/soc-labs)
+[![GRC Portfolio](https://img.shields.io/badge/GitHub-GRC--PORTFOLIO-c084fc?style=for-the-badge&logo=github)](https://github.com/RJCYBER01/GRC-Portfolio)
 
 ---
 
 ## Featured Projects
+
+### GRC Program — ABC Enterprise (ISO 27001)
+Building a sequential GRC program (Mini ISMS, Vendor Risk, SOC 2 Readiness, BIA, Incident Response) modeled on a live technical environment I administer — not a template filled in once and forgotten.
+
+- [GitHub documentation](https://github.com/RJCYBER01/GRC-Portfolio)
 
 ### Building My Cybersecurity Home Lab
 Prepared a Windows 11 learning environment using OpenVPN, Nmap, Wireshark, and Windows PowerShell.
@@ -37,31 +43,8 @@ Analyzed Windows Security Event Logs and Sysmon data to reconstruct suspicious a
 
 ---
 
-## Tools Used in Completed Work
+## Tools & Frameworks Used in Completed Work
 
-- Windows 11
-- Windows PowerShell
-- OpenVPN
-- Nmap
-- Wireshark
-- Windows Event Viewer
-- Windows Security Event Logs
-- Sysmon
+**Technical:** Windows 11 · Windows Server · Active Directory · Group Policy · Windows PowerShell · Wazuh SIEM · OpenVPN · Nmap · Wireshark
 
----
-
-## Current Learning Focus
-
-- CompTIA Security+
-- Networking fundamentals
-- Windows security and event analysis
-- Hack The Box practical labs
-- Cloud and AI security foundations
-
----
-
-## Portfolio Standard
-
-My projects are documented with clear objectives, verified tools, methodology, evidence, outcomes, lessons learned, and responsible-use statements. I do not list unfinished projects as completed experience.
-
-🌐 [ravicyberops.com](https://ravicyberops.com) · 💻 [SOC-LABS repository](https://github.com/RJCYBER01/soc-labs)
+**GRC & Compliance:** ISO/IEC 27001 · SOC 2 Trust Services Criteria · NIST SP 800-34
