@@ -1,50 +1,35 @@
-# Hi, I'm Ravi Puri 👋
+# Ravi Puri — Cybersecurity & Cloud Security Engineering | GRC as a Differentiator
 
-## Cybersecurity & GRC | Building Both the Controls and the Case for Them
+## About
 
-I'm building dual-track expertise in hands-on cybersecurity operations and GRC/compliance — administering real infrastructure (Active Directory, SIEM, Group Policy hardening) while producing the governance artifacts (risk registers, control mappings, audit documentation) that explain why those controls matter. Every item linked below represents work I have personally completed in an authorized environment and can explain in an interview.
+I'm transitioning into Cloud Security Engineering and AI/LLM Security, building hands-on technical depth in cloud architecture, infrastructure-as-code security, and security automation. My GRC background — ISO/IEC 27001 Foundation, hands-on compliance mapping — is layered on top of this technical work as a differentiator, not the core of what I do. I'm especially focused on the kind of security work that resists automation: architecture decisions, IaC security review, and evaluating AI/LLM systems for risk.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ravicyberops.com-6be4c3?style=for-the-badge)](https://ravicyberops.com)
-[![SOC Labs](https://img.shields.io/badge/GitHub-SOC--LABS-6aa9ff?style=for-the-badge&logo=github)](https://github.com/RJCYBER01/soc-labs)
-[![GRC Portfolio](https://img.shields.io/badge/GitHub-GRC--PORTFOLIO-c084fc?style=for-the-badge&logo=github)](https://github.com/RJCYBER01/GRC-Portfolio)
+## Projects
 
----
+1. **Building My Cybersecurity Home Lab**
+   Prepared a Windows 11 learning environment using OpenVPN, Nmap, Wireshark, and Windows PowerShell.
+   🔗 [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/projects/home-lab) · [Live portfolio page](https://ravicyberops.com/projects/home-lab/)
 
-## Featured Projects
+2. **Hack The Box — Meow**
+   Used VPN connectivity, Nmap reconnaissance, and Telnet service access to complete an authorized beginner machine.
+   🔗 [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/projects/htb-meow) · [Live portfolio page](https://ravicyberops.com/projects/htb-meow/)
 
-### GRC Program — ABC Enterprise (ISO 27001)
-Building a sequential GRC program (Mini ISMS, Vendor Risk, SOC 2 Readiness, BIA, Incident Response) modeled on a live technical environment I administer — not a template filled in once and forgotten.
+3. **Hack The Box — Fawn**
+   Enumerated an FTP service, tested anonymous authentication, navigated the server, and retrieved the target file.
+   🔗 [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/projects/htb-fawn) · [Live portfolio page](https://ravicyberops.com/projects/htb-fawn/)
 
-- [GitHub documentation](https://github.com/RJCYBER01/GRC-Portfolio)
+4. **Windows Intrusion Investigation**
+   Analyzed Windows Security Event Logs and Sysmon data to reconstruct suspicious activity and document the findings.
+   🔗 [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/log-analysis/windows-logging-for-soc) · [Live case study](https://ravicyberops.com/log-analysis/windows-logging-for-soc/)
 
-### Building My Cybersecurity Home Lab
-Prepared a Windows 11 learning environment using OpenVPN, Nmap, Wireshark, and Windows PowerShell.
+5. **GRC Program**
+   This project began as a manual GRC portfolio (access control audits, control mapping, risk registers). It's being actively rebuilt toward automated, evidence-generating checks — for example, replacing manual screenshots with scripted evidence pulls — as I build out my Python and cloud automation skills. Currently a mix of manual and automated components; full automation is in progress, not yet complete.
+   🔗 [GitHub documentation](https://github.com/RJCYBER01/GRC-Portfolio)
 
-- [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/projects/home-lab)
-- [Live portfolio page](https://ravicyberops.com/projects/home-lab/)
+## Currently Building Toward
 
-### Hack The Box — Meow
-Used VPN connectivity, Nmap reconnaissance, and Telnet service access to complete an authorized beginner machine.
+- **AWS cloud security** — working through AWS Cloud Practitioner, with Solutions Architect Associate and Security Specialty next
+- **Infrastructure-as-code security** — learning Terraform and IaC scanning tools (Checkov, tfsec)
+- **AI/LLM security** — studying the OWASP Top 10 for LLM Applications and building hands-on prompt-injection testing experience
 
-- [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/projects/htb-meow)
-- [Live portfolio page](https://ravicyberops.com/projects/htb-meow/)
-
-### Hack The Box — Fawn
-Enumerated an FTP service, tested anonymous authentication, navigated the server, and retrieved the target file.
-
-- [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/projects/htb-fawn)
-- [Live portfolio page](https://ravicyberops.com/projects/htb-fawn/)
-
-### Windows Intrusion Investigation
-Analyzed Windows Security Event Logs and Sysmon data to reconstruct suspicious activity and document the findings.
-
-- [GitHub documentation](https://github.com/RJCYBER01/soc-labs/tree/main/log-analysis/windows-logging-for-soc)
-- [Live case study](https://ravicyberops.com/log-analysis/windows-logging-for-soc/)
-
----
-
-## Tools & Frameworks Used in Completed Work
-
-**Technical:** Windows 11 · Windows Server · Active Directory · Group Policy · Windows PowerShell · Wazuh SIEM · OpenVPN · Nmap · Wireshark
-
-**GRC & Compliance:** ISO/IEC 27001 · SOC 2 Trust Services Criteria · NIST SP 800-34
+This section reflects active direction, not completed work — I'll move items into the Projects list above as they're built out.
