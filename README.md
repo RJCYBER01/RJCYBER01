@@ -1,47 +1,30 @@
-# Ravi Puri — IAM & Cybersecurity | Microsoft Entra ID | GRC as a Differentiator
+# Ravi Puri — Identity & Access Management (IAM) | GRC & AI Security
 
-## About
-I'm transitioning into Identity and Access Management (IAM) and cybersecurity,
-building hands-on depth in Microsoft Entra ID: user lifecycle automation, role-based
-and scoped administration, Conditional Access, privileged access, and identity
-governance, alongside defensive skills like Windows log analysis and investigation.
-Every lab is documented with masked evidence, verification tests, and what broke
-along the way. GRC knowledge (control mapping to NIST 800-53 and ISO 27001) is
-layered on top as a differentiator: I build the control, test it, and map it to the framework.
+**New York, NY** | Portfolio & Case Studies: **[ravicyberops.com](https://ravicyberops.com)** | LinkedIn: **[linkedin.com/in/ravicyberops](https://www.linkedin.com/in/ravicyberops)**
 
-## Identity & Access (current focus)
-- **SC-300 Identity Lab** — hands-on Microsoft Entra ID projects.
-  Project 1 complete: joiner/mover/leaver automation with bulk CSV import,
-  Microsoft Graph PowerShell, and sign-in verification. Repository going public soon.
+---
 
-## Foundations & Other Work
-1. **Windows Intrusion Investigation** — Analyzed Windows Security Event Logs and Sysmon
-   data to reconstruct suspicious activity and document the findings.
-   🔗 [GitHub documentation](PASTE-LINK) · [Live case study](https://ravicyberops.com/log-analysis/windows-logging-for-soc/)
+### Executive Profile
+I bridge **20+ years of global risk, vendor audit, and quality governance leadership** (leading 320+ person organizations across 8 sites for Victoria’s Secret, Macy’s, and Calvin Klein with a 99.6% audit pass rate) with hands-on **enterprise Identity & Access Management (IAM), GRC engineering, and AI Security**.
 
-2. **GRC Program** — Began as a manual GRC portfolio (access control audits, control
-   mapping, risk registers) and is being rebuilt toward automated, evidence-generating
-   checks. Currently a mix of manual and automated components.
-   🔗 [GitHub documentation](PASTE-LINK)
+Every control in my portfolio is built in a live hybrid lab environment, verified with telemetry, sanitized for public review, and mapped directly to industry frameworks (**ISO/IEC 27001:2022**, **NIST AI RMF**, **OWASP Top 10 for LLMs**, and **MITRE ATT&CK**).
 
-3. **Building My Cybersecurity Home Lab** — Prepared a Windows 11 learning environment
-   using OpenVPN, Nmap, Wireshark, and Windows PowerShell.
-   🔗 [GitHub documentation](PASTE-LINK) · [Live portfolio page](https://ravicyberops.com/projects/home-lab/)
+---
 
-4. **Hack The Box — Meow** — Used VPN connectivity, Nmap reconnaissance, and Telnet
-   service access to complete an authorized beginner machine.
-   🔗 [GitHub documentation](PASTE-LINK) · [Live portfolio page](https://ravicyberops.com/projects/htb-meow/)
+### Core Portfolio Repositories & Case Studies
 
-5. **Hack The Box — Fawn** — Enumerated an FTP service, tested anonymous authentication,
-   navigated the server, and retrieved the target file.
-   🔗 [GitHub documentation](PASTE-LINK) · [Live portfolio page](https://ravicyberops.com/projects/htb-fawn/)
+| Repository / Project | Focus Area | Key Artifacts & Technical Evidence |
+| :--- | :--- | :--- |
+| **[GRC-Portfolio](https://github.com/RJCYBER01/GRC-Portfolio)** | ISO/IEC 27001:2022, CAPA & TPRM | • **Clause 10.2 CAPA Case Study (`capa-log.csv`):** Containment, 5-Whys root cause & remediation for 6 Active Directory and Wazuh SIEM findings (`F1`–`F6`)<br>• **93-Control SoA & Risk Register** *(in progress)*<br>• **AI SaaS TPRM Assessment & SOC 2 CUEC Matrix** *(in progress)* |
+| **Hybrid Zero-Trust IAM & Entra ID** *(SC-300 Track)* | Cloud & On-Prem Identity Governance | • 4 Conditional Access policies (admin MFA, legacy auth block, FIDO2 break-glass MFA)<br>• Tenant Identity Secure Score raised from **68.42% → 80.00%**<br>• Automated Joiner-Mover-Leaver (JML) via **Microsoft Graph PowerShell**, Azure PIM, and tiered Windows Server 2025 Active Directory (`Admin Accounts` OU) |
+| **Agent Guard: AI Agent Security & ITDR** *(Capstone)* | Non-Human Identity & Policy-as-Code | • Local LLM helpdesk agent governed by **Open Policy Agent (OPA)** Rego guardrails<br>• Blocks unauthorized privilege escalation and prompt-injection lateral movement with **Wazuh SIEM** alerting and human-in-the-loop kill switch |
+| **Wazuh SIEM & Windows Log Analysis** | Continuous Control Monitoring | • Custom Wazuh XML rules reclassifying Windows Event `4728`/`4729` from `T1484` to **`T1098` (Account Manipulation)**<br>• [Windows Security & Sysmon Intrusion Investigation](https://ravicyberops.com/log-analysis/windows-logging-for-soc/) |
 
-## Currently Building Toward
-- **Microsoft SC-300** (Identity and Access Administrator) — exam in progress, October 2026
-- **CompTIA Security+** — in progress, through a structured cybersecurity training program (Nov 2026 – Mar 2027)
-- **ISO/IEC 27001 Foundation** — exam scheduled after SC-300 (fall 2026)
-- **Identity labs** — Conditional Access + MFA, Privileged Identity Management,
-  hybrid identity with Entra Cloud Sync, access reviews
-- **Next:** Okta administration lab, Entra ID → AWS IAM Identity Center SSO
+---
+
+### Credentials & Training
+* **Earned:** Google AI Professional Certificate | Cisco NetAcad (Networking, OS & Hardware Basics)
+* **In Progress:** PECB ISO/IEC 27001 Foundation *(Dec 2026)* · Microsoft SC-300 *(Jan 2027)* · CompTIA Security+ SY0-701 *(Feb 2027)*
+* **Training:** Per Scholas Cybersecurity Analyst Intensive Training (New York, NY)
 
 This section reflects active direction, not completed work — I'll move items up as they're finished.
